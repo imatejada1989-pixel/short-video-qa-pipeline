@@ -1,0 +1,32 @@
+stateDiagram-v2
+    [*] --> Source
+
+    Source --> Rendered: render per-account variant\n(layout, hook, LUT grade, -14 LUFS)
+    Rendered --> QualityGate: cinematic-clean gate\n(resolution, fps, bitrate, loudness, clipping,\nsilence, black/frozen frames, sharpness,\nletterbox, cam on top, color, watermarks)
+
+    QualityGate --> BleepCheck: pass
+    QualityGate --> BLOCKED: fail
+
+    BleepCheck --> NudityGate: no unbleeped profanity
+    BleepCheck --> BLOCKED: unbleeped profanity
+
+    NudityGate --> CaptionGuard: PASS
+    NudityGate --> BLOCKED: BLOCK or REVIEW
+    NudityGate --> BLOCKED: scan error (fail closed)
+
+    CaptionGuard --> READY_FOR_HUMAN_APPROVAL: caption rules pass
+    CaptionGuard --> BLOCKED: clip numbers, timestamps,\nfile references, paths, moderation wording
+
+    READY_FOR_HUMAN_APPROVAL --> HumanApproved: signed approval file\n(matching plan sha256)
+    READY_FOR_HUMAN_APPROVAL --> BLOCKED: rejected by reviewer
+
+    HumanApproved --> DryRunChecked: prepare_dispatch verifies\nsha256 and signer (dry run only)
+
+    BLOCKED --> [*]
+    DryRunChecked --> [*]
+
+    note right of READY_FOR_HUMAN_APPROVAL
+      Nothing auto-posts. There is no
+      transition to publish, schedule
+      or upload.
+    end note

@@ -1,0 +1,37 @@
+{
+  "_doc": "Scene-specific hooks and engagement lines from sample on-screen phrases / transcripts only (fictional sample data). Matched by media file name regex. Never invent events. No clip or sequence numbers.",
+  "clips": [
+    {
+      "match": "^novaplays-(clip)?146(-|\\.|$)",
+      "source": "on-screen phrases: WELL WHY WE / CAN'T LIKE 1V1 / PEOPLE THOUGH / WHAT THE- ",
+      "accounts": {
+        "@sample_shorts_yt": {
+          "title": "Nova didn't finish that 1v1 question 😳 | GTA 6",
+          "hook": "Nova didn't finish that 1v1 question 😳",
+          "engagement": "What do you think Nova was about to say after \"what the-\"? 👇"
+        },
+        "@sample_replay_yt": {
+          "title": "Nova Cut Off Mid 1v1 Question 🔁 | GTA 6",
+          "hook": "Nova Plays cuts off mid-question: \"what the-\" 🔁",
+          "engagement": "Watch to the end, then loop it. What was he about to say? 👇"
+        },
+        "sample_clips_ig": {
+          "hook": "Nova Plays asks why we can't 1v1 people, then \"what the-\" 😳",
+          "engagement": "What was he about to say? Tell me below 💬"
+        },
+        "sample_vault_ig": {
+          "hook": "Vault cut: Nova Plays's unfinished 1v1 question 📼",
+          "engagement": "What do you think came after \"what the-\"? 👇"
+        },
+        "@sample_clips_tt": {
+          "hook": "Nova Plays did NOT finish that 1v1 question 😳",
+          "engagement": "Finish his sentence in the comments 👇"
+        },
+        "@sample_vault_tt": {
+          "hook": "Vault find: Nova Plays stops mid-question, \"what the-\" 🎥",
+          "engagement": "What was he about to say? Drop your take 👇"
+        }
+      }
+    }
+  ]
+}
