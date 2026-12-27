@@ -1,0 +1,176 @@
+{
+"by_sha": {
+"36f1c49fdad14b1788cab4893b7d7137839a0d822ff4e71c019f81a2bd12acdd": {
+"duration": 6.0,
+"fps": 2.0,
+"frames": 12,
+"reasons": [],
+"scanned_at": "2026-12-26T12:57:44-0500",
+"sha256": "36f1c49fdad14b1788cab4893b7d7137839a0d822ff4e71c019f81a2bd12acdd",
+"top": [],
+"verdict": "PASS"
+},
+"36fe58f8069373ebd3a5aa88f885f48af6dfa645621acc5655975edf47e8bbb3": {
+"duration": 6.0,
+"fps": 2.0,
+"frames": 12,
+"reasons": [],
+"scanned_at": "2026-12-26T11:49:13-0500",
+"sha256": "36fe58f8069373ebd3a5aa88f885f48af6dfa645621acc5655975edf47e8bbb3",
+"top": [],
+"verdict": "PASS"
+},
+"722f7947b75540b980e2de170da3d992cb073d397ed2e6f61cc77b980afd5317": {
+"duration": 6.0,
+"fps": 2.0,
+"frames": 12,
+"reasons": [],
+"scanned_at": "2026-12-26T11:49:16-0500",
+"sha256": "722f7947b75540b980e2de170da3d992cb073d397ed2e6f61cc77b980afd5317",
+"top": [],
+"verdict": "PASS"
+},
+"ae4290283f50f982b070771ff9b49b428f19432c9beab501a1c036340e280a59": {
+"duration": 6.0,
+"fps": 2.0,
+"frames": 12,
+"reasons": [],
+"scanned_at": "2026-12-26T12:08:59-0500",
+"sha256": "ae4290283f50f982b070771ff9b49b428f19432c9beab501a1c036340e280a59",
+"top": [],
+"verdict": "PASS"
+},
+"b1366f97848a245d9a850fdcbf551b5a7cee130ef400e3cacb3376f8a1da5f54": {
+"duration": 6.0,
+"fps": 2.0,
+"frames": 12,
+"reasons": [],
+"scanned_at": "2026-12-26T12:10:24-0500",
+"sha256": "b1366f97848a245d9a850fdcbf551b5a7cee130ef400e3cacb3376f8a1da5f54",
+"top": [],
+"verdict": "PASS"
+},
+"c26e5eb9e8bf36729f2754f50fe89db2504e26b9bd04f65d1e78d25f9eb5f926": {
+"duration": 6.0,
+"fps": 2.0,
+"frames": 12,
+"reasons": [],
+"scanned_at": "2026-12-26T11:49:28-0500",
+"sha256": "c26e5eb9e8bf36729f2754f50fe89db2504e26b9bd04f65d1e78d25f9eb5f926",
+"top": [],
+"verdict": "PASS"
+},
+"f2a6b52c70d00622c4a390c63e7e324ae819401a242c61310d8e07b589815d10": {
+"duration": 6.0,
+"fps": 2.0,
+"frames": 12,
+"reasons": [
+"exposed body part detected (>= 0.35) in 6 of 12 sampled frames"
+],
+"scanned_at": "2026-12-26T10:46:28-0500",
+"sha256": "f2a6b52c70d00622c4a390c63e7e324ae819401a242c61310d8e07b589815d10",
+"top": [
+{
+"box": [
+22,
+985,
+357,
+152
+],
+"class": "FEMALE_BREAST_EXPOSED",
+"score": 0.46,
+"t": 3.0
+},
+{
+"box": [
+10,
+1006,
+372,
+131
+],
+"class": "FEMALE_BREAST_EXPOSED",
+"score": 0.42,
+"t": 3.5
+},
+{
+"box": [
+9,
+981,
+355,
+156
+],
+"class": "FEMALE_BREAST_EXPOSED",
+"score": 0.39,
+"t": 0.0
+},
+{
+"box": [
+7,
+1003,
+378,
+134
+],
+"class": "FEMALE_BREAST_EXPOSED",
+"score": 0.38,
+"t": 5.0
+},
+{
+"box": [
+17,
+999,
+377,
+138
+],
+"class": "FEMALE_BREAST_EXPOSED",
+"score": 0.27,
+"t": 5.5
+},
+{
+"box": [
+4,
+1001,
+371,
+136
+],
+"class": "FEMALE_BREAST_EXPOSED",
+"score": 0.26,
+"t": 0.5
+}
+],
+"verdict": "BLOCK"
+}
+},
+"by_stem": {
+"sample_source_novaplays_top_cam": {
+"duration": 6.0,
+"fps": 2.0,
+"frames": 12,
+"reasons": [],
+"scanned_at": "2026-12-26T12:08:59-0500",
+"sha256": "ae4290283f50f982b070771ff9b49b428f19432c9beab501a1c036340e280a59",
+"top": [],
+"verdict": "PASS"
+},
+"sample_source_novaplays_top_cam__sample_clips_ig": {
+"duration": 6.0,
+"fps": 2.0,
+"frames": 12,
+"reasons": [],
+"scanned_at": "2026-12-26T12:57:44-0500",
+"sha256": "36f1c49fdad14b1788cab4893b7d7137839a0d822ff4e71c019f81a2bd12acdd",
+"top": [],
+"verdict": "PASS"
+},
+"sample_source_novaplays_top_cam__sample_vault_ig": {
+"duration": 6.0,
+"fps": 2.0,
+"frames": 12,
+"reasons": [],
+"scanned_at": "2026-12-26T11:49:13-0500",
+"sha256": "36fe58f8069373ebd3a5aa88f885f48af6dfa645621acc5655975edf47e8bbb3",
+"top": [],
+"verdict": "PASS"
+}
+},
+"schema": "nudity_gate_v1"
+}
