@@ -1,0 +1,564 @@
+{
+  "sample_data": true,
+  "note": "Fictional sample data. No real creators, accounts, posts or client data.",
+  "posts": [
+    {
+      "post_id": "sample_novaplays_top_cam::sample_clips_ig",
+      "account": "sample_clips_ig",
+      "platform": "instagram",
+      "clip": "sample_novaplays_top_cam",
+      "hooks": [
+        "Nova Plays at the zombie range",
+        "Wait for Nova Plays in this zombie range",
+        "Nova Plays vs this zombie range"
+      ],
+      "comment": "Nova Plays at the zombie range goes, \"Okay, three, two, one.\"",
+      "follow_up_comment": "Would you have said that out loud too?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#ViceCity",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_novaplays_top_cam::@sample_clips_tt",
+      "account": "@sample_clips_tt",
+      "platform": "tiktok",
+      "clip": "sample_novaplays_top_cam",
+      "hooks": [
+        "Nova Plays at the zombie range",
+        "Wait for Nova Plays in this zombie range",
+        "Nova Plays vs this zombie range"
+      ],
+      "comment": "Nova Plays in the zombie range: \"Okay, three, two, one.\"",
+      "follow_up_comment": "Would you have called that the same way?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#ViceCity"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_novaplays_top_cam::@sample_shorts_yt",
+      "account": "@sample_shorts_yt",
+      "platform": "youtube",
+      "clip": "sample_novaplays_top_cam",
+      "hooks": [
+        "Nova Plays at the zombie range",
+        "Wait for Nova Plays in this zombie range",
+        "Nova Plays vs this zombie range"
+      ],
+      "comment": "Nova Plays comes out with, \"Okay, three, two, one.\"",
+      "follow_up_comment": "You riding with Nova Plays on this one?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_novaplays_top_cam::@sample_replay_yt",
+      "account": "@sample_replay_yt",
+      "platform": "youtube",
+      "clip": "sample_novaplays_top_cam",
+      "hooks": [
+        "Nova Plays at the zombie range",
+        "Wait for Nova Plays in this zombie range",
+        "Nova Plays vs this zombie range"
+      ],
+      "comment": "The line from Nova Plays is, \"Okay, three, two, one.\"",
+      "follow_up_comment": "What do you think happens next?",
+      "hashtags": [
+        "#GTA6",
+        "#ViceCity",
+        "#Leonida",
+        "#GTA6Clips"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_novaplays_top_cam::sample_vault_ig",
+      "account": "sample_vault_ig",
+      "platform": "instagram",
+      "clip": "sample_novaplays_top_cam",
+      "hooks": [
+        "Nova Plays at the zombie range",
+        "Wait for Nova Plays in this zombie range",
+        "Nova Plays vs this zombie range"
+      ],
+      "comment": "The line in this clip is, \"Okay, three, two, one.\"",
+      "follow_up_comment": "Would you have called that the same way?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Vault",
+        "#ViceCity",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_novaplays_top_cam::@sample_vault_tt",
+      "account": "@sample_vault_tt",
+      "platform": "tiktok",
+      "clip": "sample_novaplays_top_cam",
+      "hooks": [
+        "Nova Plays at the zombie range",
+        "Wait for Nova Plays in this zombie range",
+        "Nova Plays vs this zombie range"
+      ],
+      "comment": "Nova Plays is in the zombie range in this clip.",
+      "follow_up_comment": "Do you ride this out or back off?",
+      "hashtags": [
+        "#GTA6",
+        "#Leonida",
+        "#GTA6Vault",
+        "#ViceCity"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_pixelpilot_top_pip::sample_clips_ig",
+      "account": "sample_clips_ig",
+      "platform": "instagram",
+      "clip": "sample_pixelpilot_top_pip",
+      "hooks": [
+        "Pixel Pilot at the crane drop",
+        "Wait for Pixel Pilot in this crane drop",
+        "Pixel Pilot vs this crane drop"
+      ],
+      "comment": "Pixel Pilot at the crane drop goes, \"Grab that thing, Lulu.\"",
+      "follow_up_comment": "Do you ride this out or back off?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#ViceCity",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_pixelpilot_top_pip::@sample_clips_tt",
+      "account": "@sample_clips_tt",
+      "platform": "tiktok",
+      "clip": "sample_pixelpilot_top_pip",
+      "hooks": [
+        "Pixel Pilot at the crane drop",
+        "Wait for Pixel Pilot in this crane drop",
+        "Pixel Pilot vs this crane drop"
+      ],
+      "comment": "Pixel Pilot in the crane drop: \"Grab that thing, Lulu.\"",
+      "follow_up_comment": "Would you make the same move?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#ViceCity"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_pixelpilot_top_pip::@sample_shorts_yt",
+      "account": "@sample_shorts_yt",
+      "platform": "youtube",
+      "clip": "sample_pixelpilot_top_pip",
+      "hooks": [
+        "Pixel Pilot at the crane drop",
+        "Wait for Pixel Pilot in this crane drop",
+        "Pixel Pilot vs this crane drop"
+      ],
+      "comment": "Pixel Pilot comes out with, \"Grab that thing, Lulu.\"",
+      "follow_up_comment": "Would you have said that out loud too?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_pixelpilot_top_pip::@sample_replay_yt",
+      "account": "@sample_replay_yt",
+      "platform": "youtube",
+      "clip": "sample_pixelpilot_top_pip",
+      "hooks": [
+        "Pixel Pilot at the crane drop",
+        "Wait for Pixel Pilot in this crane drop",
+        "Pixel Pilot vs this crane drop"
+      ],
+      "comment": "The line from Pixel Pilot is, \"Grab that thing, Lulu.\"",
+      "follow_up_comment": "Would you have said that out loud too?",
+      "hashtags": [
+        "#GTA6",
+        "#ViceCity",
+        "#Leonida",
+        "#GTA6Clips"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_pixelpilot_top_pip::sample_vault_ig",
+      "account": "sample_vault_ig",
+      "platform": "instagram",
+      "clip": "sample_pixelpilot_top_pip",
+      "hooks": [
+        "Pixel Pilot at the crane drop",
+        "Wait for Pixel Pilot in this crane drop",
+        "Pixel Pilot vs this crane drop"
+      ],
+      "comment": "The line in this clip is, \"Grab that thing, Lulu.\"",
+      "follow_up_comment": "What's your first move in this spot?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Vault",
+        "#ViceCity",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_pixelpilot_top_pip::@sample_vault_tt",
+      "account": "@sample_vault_tt",
+      "platform": "tiktok",
+      "clip": "sample_pixelpilot_top_pip",
+      "hooks": [
+        "Pixel Pilot at the crane drop",
+        "Wait for Pixel Pilot in this crane drop",
+        "Pixel Pilot vs this crane drop"
+      ],
+      "comment": "Pixel Pilot is in the crane drop in this clip.",
+      "follow_up_comment": "Would you walk into this crane drop?",
+      "hashtags": [
+        "#GTA6",
+        "#Leonida",
+        "#GTA6Vault",
+        "#ViceCity"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_riverarcade_bottom_pip::sample_clips_ig",
+      "account": "sample_clips_ig",
+      "platform": "instagram",
+      "clip": "sample_riverarcade_bottom_pip",
+      "hooks": [
+        "River Arcade at the night drive",
+        "Wait for River Arcade in this night drive",
+        "River Arcade vs this night drive"
+      ],
+      "comment": "River Arcade at the night drive goes, \"Look at that skyline.\"",
+      "follow_up_comment": "Be honest, are you trying this yourself?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#ViceCity",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_riverarcade_bottom_pip::@sample_clips_tt",
+      "account": "@sample_clips_tt",
+      "platform": "tiktok",
+      "clip": "sample_riverarcade_bottom_pip",
+      "hooks": [
+        "River Arcade at the night drive",
+        "Wait for River Arcade in this night drive",
+        "River Arcade vs this night drive"
+      ],
+      "comment": "River Arcade in the night drive: \"Look at that skyline.\"",
+      "follow_up_comment": "Be honest, are you trying this yourself?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#ViceCity"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_riverarcade_bottom_pip::@sample_shorts_yt",
+      "account": "@sample_shorts_yt",
+      "platform": "youtube",
+      "clip": "sample_riverarcade_bottom_pip",
+      "hooks": [
+        "River Arcade at the night drive",
+        "Wait for River Arcade in this night drive",
+        "River Arcade vs this night drive"
+      ],
+      "comment": "River Arcade comes out with, \"Look at that skyline.\"",
+      "follow_up_comment": "You hopping in or watching from the sidewalk?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_riverarcade_bottom_pip::@sample_replay_yt",
+      "account": "@sample_replay_yt",
+      "platform": "youtube",
+      "clip": "sample_riverarcade_bottom_pip",
+      "hooks": [
+        "River Arcade at the night drive",
+        "Wait for River Arcade in this night drive",
+        "River Arcade vs this night drive"
+      ],
+      "comment": "The line from River Arcade is, \"Look at that skyline.\"",
+      "follow_up_comment": "You hopping in or watching from the sidewalk?",
+      "hashtags": [
+        "#GTA6",
+        "#ViceCity",
+        "#Leonida",
+        "#GTA6Clips"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_riverarcade_bottom_pip::sample_vault_ig",
+      "account": "sample_vault_ig",
+      "platform": "instagram",
+      "clip": "sample_riverarcade_bottom_pip",
+      "hooks": [
+        "River Arcade at the night drive",
+        "Wait for River Arcade in this night drive",
+        "River Arcade vs this night drive"
+      ],
+      "comment": "The line in this clip is, \"Look at that skyline.\"",
+      "follow_up_comment": "Are you staying or bailing on this one?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Vault",
+        "#ViceCity",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_riverarcade_bottom_pip::@sample_vault_tt",
+      "account": "@sample_vault_tt",
+      "platform": "tiktok",
+      "clip": "sample_riverarcade_bottom_pip",
+      "hooks": [
+        "River Arcade at the night drive",
+        "Wait for River Arcade in this night drive",
+        "River Arcade vs this night drive"
+      ],
+      "comment": "River Arcade is in the night drive in this clip.",
+      "follow_up_comment": "Are you rewinding this one or keeping it moving?",
+      "hashtags": [
+        "#GTA6",
+        "#Leonida",
+        "#GTA6Vault",
+        "#ViceCity"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_quietquest_letterbox::sample_clips_ig",
+      "account": "sample_clips_ig",
+      "platform": "instagram",
+      "clip": "sample_quietquest_letterbox",
+      "hooks": [
+        "Quiet Quest at the harbor chase",
+        "Wait for Quiet Quest in this harbor chase",
+        "Quiet Quest vs this harbor chase"
+      ],
+      "comment": "Quiet Quest at the harbor chase goes, \"Not the boat again.\"",
+      "follow_up_comment": "What's your first move in this spot?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#ViceCity",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_quietquest_letterbox::@sample_clips_tt",
+      "account": "@sample_clips_tt",
+      "platform": "tiktok",
+      "clip": "sample_quietquest_letterbox",
+      "hooks": [
+        "Quiet Quest at the harbor chase",
+        "Wait for Quiet Quest in this harbor chase",
+        "Quiet Quest vs this harbor chase"
+      ],
+      "comment": "Quiet Quest in the harbor chase: \"Not the boat again.\"",
+      "follow_up_comment": "Do you ride this out or back off?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#ViceCity"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_quietquest_letterbox::@sample_shorts_yt",
+      "account": "@sample_shorts_yt",
+      "platform": "youtube",
+      "clip": "sample_quietquest_letterbox",
+      "hooks": [
+        "Quiet Quest at the harbor chase",
+        "Wait for Quiet Quest in this harbor chase",
+        "Quiet Quest vs this harbor chase"
+      ],
+      "comment": "Quiet Quest comes out with, \"Not the boat again.\"",
+      "follow_up_comment": "What would you have done here?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Clips",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_quietquest_letterbox::@sample_replay_yt",
+      "account": "@sample_replay_yt",
+      "platform": "youtube",
+      "clip": "sample_quietquest_letterbox",
+      "hooks": [
+        "Quiet Quest at the harbor chase",
+        "Wait for Quiet Quest in this harbor chase",
+        "Quiet Quest vs this harbor chase"
+      ],
+      "comment": "The line from Quiet Quest is, \"Not the boat again.\"",
+      "follow_up_comment": "Would you have called that the same way?",
+      "hashtags": [
+        "#GTA6",
+        "#ViceCity",
+        "#Leonida",
+        "#GTA6Clips"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_quietquest_letterbox::sample_vault_ig",
+      "account": "sample_vault_ig",
+      "platform": "instagram",
+      "clip": "sample_quietquest_letterbox",
+      "hooks": [
+        "Quiet Quest at the harbor chase",
+        "Wait for Quiet Quest in this harbor chase",
+        "Quiet Quest vs this harbor chase"
+      ],
+      "comment": "The line in this clip is, \"Not the boat again.\"",
+      "follow_up_comment": "You hopping in or watching from the sidewalk?",
+      "hashtags": [
+        "#GTA6",
+        "#GTAVI",
+        "#GTA6Vault",
+        "#ViceCity",
+        "#Leonida"
+      ],
+      "sample_data": true
+    },
+    {
+      "post_id": "sample_quietquest_letterbox::@sample_vault_tt",
+      "account": "@sample_vault_tt",
+      "platform": "tiktok",
+      "clip": "sample_quietquest_letterbox",
+      "hooks": [
+        "Quiet Quest at the harbor chase",
+        "Wait for Quiet Quest in this harbor chase",
+        "Quiet Quest vs this harbor chase"
+      ],
+      "comment": "Quiet Quest is in the harbor chase in this clip.",
+      "follow_up_comment": "Would you have called that the same way?",
+      "hashtags": [
+        "#GTA6",
+        "#Leonida",
+        "#GTA6Vault",
+        "#ViceCity"
+      ],
+      "sample_data": true
+    }
+  ],
+  "videos": {
+    "sample_novaplays_top_cam": {
+      "hooks": [
+        {
+          "text": "Nova Plays at the zombie range",
+          "angle": "scene"
+        },
+        {
+          "text": "Wait for Nova Plays in this zombie range",
+          "angle": "curiosity"
+        },
+        {
+          "text": "Nova Plays vs this zombie range",
+          "angle": "proof"
+        }
+      ],
+      "sample_data": true
+    },
+    "sample_pixelpilot_top_pip": {
+      "hooks": [
+        {
+          "text": "Pixel Pilot at the crane drop",
+          "angle": "scene"
+        },
+        {
+          "text": "Wait for Pixel Pilot in this crane drop",
+          "angle": "curiosity"
+        },
+        {
+          "text": "Pixel Pilot vs this crane drop",
+          "angle": "proof"
+        }
+      ],
+      "sample_data": true
+    },
+    "sample_riverarcade_bottom_pip": {
+      "hooks": [
+        {
+          "text": "River Arcade at the night drive",
+          "angle": "scene"
+        },
+        {
+          "text": "Wait for River Arcade in this night drive",
+          "angle": "curiosity"
+        },
+        {
+          "text": "River Arcade vs this night drive",
+          "angle": "proof"
+        }
+      ],
+      "sample_data": true
+    },
+    "sample_quietquest_letterbox": {
+      "hooks": [
+        {
+          "text": "Quiet Quest at the harbor chase",
+          "angle": "scene"
+        },
+        {
+          "text": "Wait for Quiet Quest in this harbor chase",
+          "angle": "curiosity"
+        },
+        {
+          "text": "Quiet Quest vs this harbor chase",
+          "angle": "proof"
+        }
+      ],
+      "sample_data": true
+    }
+  }
+}
