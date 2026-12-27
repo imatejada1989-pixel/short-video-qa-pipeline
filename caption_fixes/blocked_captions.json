@@ -1,0 +1,103 @@
+[
+ {
+  "post_id": "",
+  "account": "",
+  "context": "",
+  "fields": {
+   "summary": "Harbor Plays goes oh shit at the range"
+  },
+  "violations": [
+   {
+    "field": "summary",
+    "rule": "moderation",
+    "match": "moderation word: shit"
+   }
+  ],
+  "blocked_at": "2026-12-26T18:30:55.966901+00:00"
+ },
+ {
+  "post_id": "",
+  "account": "",
+  "context": "",
+  "fields": {
+   "youtube_title": "Copper Comet after jacking a car | GTA 6"
+  },
+  "violations": [
+   {
+    "field": "youtube_title",
+    "rule": "moderation",
+    "match": "moderation word: jacking"
+   }
+  ],
+  "blocked_at": "2026-12-26T18:30:55.967254+00:00"
+ },
+ {
+  "post_id": "",
+  "account": "",
+  "context": "",
+  "fields": {
+   "followUpComment": "I won't shoot you, I promise"
+  },
+  "violations": [
+   {
+    "field": "followUpComment",
+    "rule": "moderation",
+    "match": "moderation word: shoot"
+   }
+  ],
+  "blocked_at": "2026-12-26T18:30:55.967542+00:00"
+ },
+ {
+  "post_id": "t",
+  "account": "",
+  "context": "test",
+  "fields": {
+   "summary": "Hook line here 🔥\nFollow for more\n\n#TagAx #TagBx #TagCx #TagDx #TagEx #TagFx #TagGx #TagHx #TagIx #TagJx #TagKx"
+  },
+  "violations": [
+   {
+    "field": "summary",
+    "rule": "ig_hashtags_over_10",
+    "match": "11 hashtags"
+   }
+  ],
+  "blocked_at": "2026-12-26T18:30:55.970700+00:00"
+ },
+ {
+  "post_id": "t",
+  "account": "sample_clips_ig",
+  "context": "test",
+  "fields": {
+   "summary": "Hook line here 🔥\nFollow for more\n\n#TagAx #TagBx #TagCx #TagDx #TagEx #TagFx #TagGx #TagHx #TagIx #TagJx #TagKx"
+  },
+  "violations": [
+   {
+    "field": "summary",
+    "rule": "ig_hashtags_over_10",
+    "match": "11 hashtags"
+   }
+  ],
+  "blocked_at": "2026-12-26T18:30:55.971076+00:00"
+ },
+ {
+  "post_id": "t",
+  "account": "",
+  "context": "test",
+  "fields": {
+   "summary": "Hook line here 🔥\n59 min into the stream.\n\n#GTA6 #GTAVI #ViceCity"
+  },
+  "violations": [
+   {
+    "field": "summary",
+    "rule": "min_into",
+    "match": "59 min into"
+   },
+   {
+    "field": "summary",
+    "rule": "into_stream",
+    "match": "into the stream"
+   }
+  ],
+  "blocked_at": "2026-12-26T18:30:55.971873+00:00"
+ }
+]
